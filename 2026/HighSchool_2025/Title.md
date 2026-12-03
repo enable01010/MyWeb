@@ -16,4 +16,5 @@
     <li><a href="#/Document/C_hurikaeri/GameSystem.md">ゲームでよく使うシステム</a></li>
     <li><a href="#/Document/C_hurikaeri/Save.md">セーブ</a></li>
     <li><a href="#/Document/C_hurikaeri/GameStyle.md">ゲームの工夫</a></li>
+    <li><a href="#/Document/C_hurikaeri/GameStyleFeeling.md">ゲームの工夫・手ごたえを作ろう</a></li>
 </ul>
