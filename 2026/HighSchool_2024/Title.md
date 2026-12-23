@@ -18,4 +18,5 @@
     <li><a href="#/Document/C_hurikaeri/SQL1.md">SQL1</a></li>
     <li><a href="#/Document/C_hurikaeri/SQL2.md">SQL2</a></li>
     <li><a href="#/Document/C_hurikaeri/InputAPI.md">いろいろな入力とAPI</a></li>
+    <li><a href="#/Document/C_hurikaeri/Yuremono.md">揺れものを作ろう</a></li>
 </ul>
